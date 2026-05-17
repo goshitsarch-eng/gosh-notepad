@@ -1,6 +1,6 @@
 {
   "name": "gosh-notepad",
-  "version": "3.1.5",
+  "version": "3.1.6",
   "description": "Windows 95/98 Notepad Clone",
   "author": {
     "name": "Goshitsarch",
@@ -29,22 +29,29 @@
   "devDependencies": {
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
-    "@vitejs/plugin-react": "^5.2.0",
+    "@vitejs/plugin-react": "^6.0.2",
     "concurrently": "^9.2.1",
     "cross-env": "^10.1.0",
-    "electron": "^41.2.1",
-    "electron-builder": "^26.7.0",
-    "jsdom": "^29.0.2",
-    "vite": "^7.3.2",
-    "vitest": "^4.0.18",
-    "wait-on": "^9.0.3"
+    "electron": "^42.1.0",
+    "electron-builder": "^26.8.1",
+    "esbuild": "^0.28.0",
+    "jsdom": "^29.1.1",
+    "vite": "^8.0.13",
+    "vitest": "^4.1.6",
+    "wait-on": "^9.0.10"
   },
   "dependencies": {
-    "@fontsource/noto-sans": "^5.2.6",
-    "@fontsource/noto-sans-mono": "^5.2.6",
-    "98.css": "^0.1.20",
-    "electron-updater": "^6.7.3",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4"
+    "@fontsource/noto-sans": "^5.2.10",
+    "@fontsource/noto-sans-mono": "^5.2.10",
+    "98.css": "^0.1.21",
+    "electron-updater": "^6.8.3",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "overrides": {
+    "@xmldom/xmldom": "^0.9.10",
+    "axios": "^1.16.1",
+    "ip-address": "^10.2.0",
+    "plist": "^4.0.0"
   }
 }

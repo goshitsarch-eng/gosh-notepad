@@ -12,6 +12,7 @@ export default defineConfig({
     target: 'es2021',
     outDir: 'dist',
     emptyOutDir: true,
+    cssMinify: 'esbuild',
   },
   base: './',
 });

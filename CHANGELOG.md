@@ -1,5 +1,21 @@
 # Changelog
 
+## [3.1.6] - 2026-05-16
+
+### Security
+
+- **Dependabot CVEs** — closed 11 advisories via npm `overrides` on build-toolchain transitives:
+  - `@xmldom/xmldom` 0.8 → 0.9 (3 high: comment / processing-instruction / DocumentType injection)
+  - `axios` 1.15 → 1.16 (7 advisories: prototype-pollution gadgets in `validateStatus` / `parseReviver` / `withXSRFToken`, header injection, CRLF in multipart, `no_proxy` SSRF, null-byte injection in URLSearchParams)
+  - `ip-address` 10.1 → 10.2 (Address6 XSS)
+  - `plist` overridden to ^4.0.0 so app-builder-lib's CJS `require("plist")` resolves a build that targets xmldom 0.9 (plist 5 is ESM-only)
+
+### Dependencies
+
+- **Frameworks** — Electron 41 → 42 (Chromium update), Vite 7 → 8, @vitejs/plugin-react 5 → 6
+- **Vite 8 ↔ 98.css** — Vite 8 ships with rolldown and no bundled esbuild; `cssMinify: 'esbuild'` pinned in `vite.config.mjs` and `esbuild` added as a devDependency so the invalid CSS in `98.css` minifies without lightningcss (the v3.1.5 blocker)
+- patch/minor bumps across `vitest`, `electron-builder`, `electron-updater`, `jsdom`, `wait-on`, `react`, `react-dom`, `98.css`, `@fontsource/noto-sans`, `@fontsource/noto-sans-mono`
+
 ## [3.1.5] - 2026-04-17
 
 ### Fixed
